@@ -1,7 +1,7 @@
 {
- "last_run": "2026-11-27T14:49-05:00",
- "run_label": "Fri Nov 27, 2026 · 2:49 PM",
- "next_run": "2026-11-28T07:00-05:00",
+ "last_run": "2026-11-28T13:42-05:00",
+ "run_label": "Sat Nov 28, 2026 · 1:42 PM",
+ "next_run": "2026-11-29T07:00-05:00",
  "home": {
   "name": "Newmarket",
   "lat": 44.0592,
@@ -25,8 +25,8 @@
   "fresh": 5
  },
  "source_counts": {
-  "ok": 23,
-  "failed": 18,
+  "ok": 22,
+  "failed": 19,
   "total": 70
  },
  "skipped": {
