@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-05T14:07-05:00",
- "run_label": "Sat Dec 5, 2026 · 2:07 PM",
- "next_run": "2026-12-06T07:00-05:00",
+ "last_run": "2026-12-06T14:04-05:00",
+ "run_label": "Sun Dec 6, 2026 · 2:04 PM",
+ "next_run": "2026-12-07T07:00-05:00",
  "home": {
   "name": "Newmarket",
   "lat": 44.0592,
@@ -25,12 +25,12 @@
   "fresh": 5
  },
  "source_counts": {
-  "ok": 23,
-  "failed": 18,
+  "ok": 22,
+  "failed": 20,
   "total": 70
  },
  "skipped": {
-  "no keyword match": 5
+  "no keyword match": 7
  },
  "first_run": false
 }
