@@ -7,7 +7,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 30.0
+   "seconds": 29.6
   },
   {
    "name": "AECOM",
@@ -16,7 +16,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 3.2
+   "seconds": 3.1
   },
   {
    "name": "ATS Corporation",
@@ -25,7 +25,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 9.2
+   "seconds": 8.9
   },
   {
    "name": "BWXT",
@@ -34,7 +34,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 8.4
+   "seconds": 8.3
   },
   {
    "name": "Bombardier",
@@ -43,16 +43,16 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 6.4
+   "seconds": 5.9
   },
   {
    "name": "Celestica",
    "type": "successfactors",
    "status": "ok",
-   "found": 23,
-   "kept": 23,
+   "found": 24,
+   "kept": 24,
    "message": "",
-   "seconds": 33.4
+   "seconds": 34.1
   },
   {
    "name": "Claude weekly discovery",
@@ -75,10 +75,10 @@
    "name": "Hatch",
    "type": "successfactors",
    "status": "ok",
-   "found": 0,
-   "kept": 0,
+   "found": 1,
+   "kept": 1,
    "message": "",
-   "seconds": 14.5
+   "seconds": 15.8
   },
   {
    "name": "Honeywell",
@@ -96,16 +96,16 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 5.9
+   "seconds": 5.4
   },
   {
    "name": "Job Bank Canada",
    "type": "jobbank",
    "status": "ok",
-   "found": 5,
-   "kept": 2,
+   "found": 6,
+   "kept": 3,
    "message": "",
-   "seconds": 15.4
+   "seconds": 12.8
   },
   {
    "name": "Kepler Communications",
@@ -114,16 +114,16 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 0.5
+   "seconds": 1.0
   },
   {
    "name": "Kinectrics",
    "type": "successfactors",
    "status": "ok",
-   "found": 4,
-   "kept": 3,
+   "found": 2,
+   "kept": 2,
    "message": "",
-   "seconds": 9.3
+   "seconds": 7.3
   },
   {
    "name": "Magellan Aerospace",
@@ -141,7 +141,7 @@
    "found": 7,
    "kept": 6,
    "message": "",
-   "seconds": 14.6
+   "seconds": 14.3
   },
   {
    "name": "Nexteer Automotive",
@@ -150,7 +150,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 5.4
+   "seconds": 5.5
   },
   {
    "name": "Ontario Power Generation",
@@ -165,10 +165,10 @@
    "name": "Procter & Gamble",
    "type": "phenom",
    "status": "ok",
-   "found": 1,
-   "kept": 1,
+   "found": 3,
+   "kept": 2,
    "message": "",
-   "seconds": 30.7
+   "seconds": 32.5
   },
   {
    "name": "Stantec",
@@ -186,7 +186,7 @@
    "found": 2,
    "kept": 0,
    "message": "",
-   "seconds": 32.6
+   "seconds": 41.6
   },
   {
    "name": "Toronto Hydro",
@@ -231,7 +231,7 @@
    "found": 0,
    "kept": 0,
    "message": "robots.txt asks automated tools not to read /v1/companies/BoschGroup/postings",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Tesla",
@@ -240,7 +240,7 @@
    "found": 0,
    "kept": 0,
    "message": "site refused access (HTTP 403)",
-   "seconds": 0.2
+   "seconds": 0.0
   },
   {
    "name": "AtkinsRéalis",
@@ -249,7 +249,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.3
+   "seconds": 18.1
   },
   {
    "name": "Bruce Power",
@@ -258,7 +258,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.4
+   "seconds": 19.2
   },
   {
    "name": "CAE",
@@ -267,7 +267,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 34.9
+   "seconds": 19.9
   },
   {
    "name": "Enbridge",
@@ -276,7 +276,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.3
+   "seconds": 19.2
   },
   {
    "name": "GE Vernova",
@@ -285,7 +285,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 29.3
+   "seconds": 18.2
   },
   {
    "name": "General Motors Canada",
@@ -303,7 +303,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.3
+   "seconds": 19.1
   },
   {
    "name": "Johnson Controls",
@@ -312,7 +312,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.3
+   "seconds": 30.2
   },
   {
    "name": "Johnson Electric",
@@ -321,7 +321,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.3
+   "seconds": 19.1
   },
   {
    "name": "Magna International",
@@ -330,7 +330,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 30.6
+   "seconds": 19.1
   },
   {
    "name": "Mondelez International",
@@ -357,7 +357,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.2
+   "seconds": 19.1
   },
   {
    "name": "Stryker",
@@ -366,7 +366,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.3
+   "seconds": 28.3
   },
   {
    "name": "Toyota Canada",
@@ -383,8 +383,8 @@
    "status": "error",
    "found": 0,
    "kept": 0,
-   "message": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://toyota.wd5.myworkdayjobs.com/wday/cxs/toyota/Toyota_CA_Co-op_Site/jobs",
-   "seconds": 9.5
+   "message": "HTTPError: HTTP 429",
+   "seconds": 18.1
   },
   {
    "name": "ecobee",
@@ -393,7 +393,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.3
+   "seconds": 20.4
   },
   {
    "name": "AMD (Markham)",
