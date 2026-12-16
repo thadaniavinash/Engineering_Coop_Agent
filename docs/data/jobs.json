@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:21-05:00",
+ "generated": "2026-12-15T23:57-05:00",
  "jobs": [
   {
    "id": "ca767fe7f3c2",
@@ -255,6 +255,48 @@
    "active": true,
    "is_new": false,
    "score": 79
+  },
+  {
+   "id": "f16f1f2d98a8",
+   "title": "Student Intern, Supply Line Management",
+   "company": "Celestica",
+   "sector": "Electronics manufacturing",
+   "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Supply-Line-Management-ON/1466392033/",
+   "source": "Celestica",
+   "source_type": "successfactors",
+   "city": "Toronto",
+   "location": "Toronto",
+   "region": "ontario",
+   "km": 46,
+   "mode": "Hybrid",
+   "term": "16",
+   "term_months": [
+    16
+   ],
+   "start": "2027-05",
+   "pay": [
+    23.0,
+    30.0
+   ],
+   "kw": [
+    "Design",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [
+    "CAD"
+   ],
+   "match": 0.62,
+   "citizen": false,
+   "posted": "2026-12-15",
+   "deadline": null,
+   "snippet": "Req ID: 141006 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "missed": 0,
+   "active": true,
+   "is_new": true,
+   "score": 77
   },
   {
    "id": "ce77ae1cfa96",
@@ -798,6 +840,48 @@
    "score": 69
   },
   {
+   "id": "49f6568e0767",
+   "title": "Operational Excellence Co-op Student (8 - 12 month term)",
+   "company": "Magellan Aerospace",
+   "sector": "Aerospace",
+   "url": "https://careers.magellan.aero/job/Mississauga-Operational-Excellence-Co-op-Student-%288-12-month-term%29-ON-L4T-1A9/606381717/",
+   "source": "Magellan Aerospace",
+   "source_type": "successfactors",
+   "city": "Mississauga",
+   "location": "Mississauga",
+   "region": "ontario",
+   "km": 54,
+   "mode": "",
+   "term": "12",
+   "term_months": [
+    8,
+    12
+   ],
+   "start": "unclear",
+   "pay": [
+    20.0,
+    24.0
+   ],
+   "kw": [
+    "Mechanical Engineering",
+    "Design",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [],
+   "match": 0.8,
+   "citizen": false,
+   "posted": "2026-11-20",
+   "deadline": null,
+   "snippet": "Magellan Aerospace is a global, integrated aerospace company that provides complex assemblies and systems solutions to aircraft and engine manufacturers, and defence and space agencies worldwide. At Magellan we have over 80 years of collective knowledge and experience in the aerospace industry, and believe one truth: People create value. Employees are our greatest resource in working towards a successful future, and together we build professional relationships that thrive. We know that personal development is fundamental to the success of every individual and invest in our employees. When you are part of Magellan, you are part of the team! Position Summary Magellan Aerospace, Mississauga has",
+   "first_seen": "2026-09-23",
+   "last_seen": "2026-12-15",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 69
+  },
+  {
    "id": "406e3168f000",
    "title": "GE Vernova Nuclear Canadian Licensing Intern - 12 Co-op",
    "company": "GE Vernova",
@@ -1241,6 +1325,45 @@
    "active": true,
    "is_new": false,
    "score": 61
+  },
+  {
+   "id": "82251d236d39",
+   "title": "Manufacturing & Engineering Technical Co-Op - May 2027 Start",
+   "company": "Procter & Gamble",
+   "sector": "Consumer goods",
+   "url": "https://www.pgcareers.com/global/en/job/R000158888/Manufacturing-Engineering-Technical-Co-Op-May-2027-Start",
+   "source": "Procter & Gamble",
+   "source_type": "phenom",
+   "city": "Belleville",
+   "location": "Belleville",
+   "region": "ontario",
+   "km": 166,
+   "mode": "On-site",
+   "term": "12",
+   "term_months": [
+    4,
+    8,
+    12
+   ],
+   "start": "2027-05",
+   "pay": null,
+   "kw": [
+    "Mechanical Engineering",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [],
+   "match": 0.65,
+   "citizen": false,
+   "posted": "2026-09-09",
+   "deadline": null,
+   "snippet": "Job Location Belleville Job Description Would you like to develop your engineering & technical skills as the next generation of leaders at one of Canada’s Top 100 Employers for Young People (2026)? Our Product Supply group is responsible for the manufacturing and delivery of all our products. It's the bread and butter of what makes P&G such a great company to work for. If you are passionate about inventing, developing, reapplying and delivering manufacturing processes and technologies, then this role is perfect for you. We are currently hiring for 4, 8 and 12 month co-ops, starting May 2027 at P&G’s largest Feminine Care products manufacturing site, located in Belleville, Ontario, where we m",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "missed": 0,
+   "active": true,
+   "is_new": true,
+   "score": 60
   },
   {
    "id": "dfa51ac03962",
@@ -2519,6 +2642,40 @@
    "is_new": false,
    "score": 55,
    "missed_on": "2026-11-03"
+  },
+  {
+   "id": "65a99d0546df",
+   "title": "Internship 2027: Designer - Mechanical Engineering",
+   "company": "Hatch",
+   "sector": "Engineering consulting",
+   "url": "https://jobs.hatch.com/job/Johannesburg-Internship-2027-Designer-Mechanical-Engineering-Gaut/1458870700/",
+   "source": "Hatch",
+   "source_type": "successfactors",
+   "city": null,
+   "location": "Johannesburg, Gauteng, ZA",
+   "region": "unknown",
+   "km": null,
+   "mode": "",
+   "term": "unclear",
+   "term_months": [],
+   "start": "unclear",
+   "pay": null,
+   "kw": [
+    "Mechanical Engineering",
+    "Systems"
+   ],
+   "skills": [],
+   "match": 0.6,
+   "citizen": true,
+   "posted": "2026-12-15",
+   "deadline": null,
+   "snippet": "Requisition ID: 103640 Job Category: Engineering Location: Johannesburg, Gauteng, South Africa Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Join our Project Delivery Group (PDG), a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies, ",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "missed": 0,
+   "active": true,
+   "is_new": true,
+   "score": 54
   },
   {
    "id": "f35a4534f73e",
@@ -5109,10 +5266,11 @@
    "snippet": "Job Location CINCINNATI GENERAL OFFICES Job Description P&G is the largest consumer packaged goods company in the world. We have operations in over 75 countries, with 65 trusted brands that improve lives for 5 billion consumers worldwide. This brings many advantages, including the opportunity for our employees to enjoy a diverse and rewarding lifelong career filled with new and exciting challenges. We give you the tools to become a world class leader! P&G is recognized as one of the Top Companies for Executive Women, Fast Company Best Workplace for Innovators, and as one of the Most Reputable Companies by both Forbes and Fortune. How would you like to spend your summer on a dynamic team supp",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-15",
-   "missed": 0,
+   "missed": 1,
    "active": true,
    "is_new": false,
-   "score": 40
+   "score": 40,
+   "missed_on": "2026-12-15"
   },
   {
    "id": "6df58269ccea",
@@ -6534,49 +6692,6 @@
    "first_seen": "2026-10-06",
    "last_seen": "2026-12-09",
    "missed": 5,
-   "active": false,
-   "is_new": false,
-   "score": 69,
-   "missed_on": "2026-12-15"
-  },
-  {
-   "id": "49f6568e0767",
-   "title": "Operational Excellence Co-op Student (8 - 12 month term)",
-   "company": "Magellan Aerospace",
-   "sector": "Aerospace",
-   "url": "https://careers.magellan.aero/job/Mississauga-Operational-Excellence-Co-op-Student-%288-12-month-term%29-ON-L4T-1A9/606381717/",
-   "source": "Magellan Aerospace",
-   "source_type": "successfactors",
-   "city": "Mississauga",
-   "location": "Mississauga",
-   "region": "ontario",
-   "km": 54,
-   "mode": "",
-   "term": "12",
-   "term_months": [
-    8,
-    12
-   ],
-   "start": "unclear",
-   "pay": [
-    20.0,
-    24.0
-   ],
-   "kw": [
-    "Mechanical Engineering",
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [],
-   "match": 0.8,
-   "citizen": false,
-   "posted": "2026-11-20",
-   "deadline": null,
-   "snippet": "Magellan Aerospace is a global, integrated aerospace company that provides complex assemblies and systems solutions to aircraft and engine manufacturers, and defence and space agencies worldwide. At Magellan we have over 80 years of collective knowledge and experience in the aerospace industry, and believe one truth: People create value. Employees are our greatest resource in working towards a successful future, and together we build professional relationships that thrive. We know that personal development is fundamental to the success of every individual and invest in our employees. When you are part of Magellan, you are part of the team! Position Summary Magellan Aerospace, Mississauga has",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-11-23",
-   "missed": 20,
    "active": false,
    "is_new": false,
    "score": 69,
