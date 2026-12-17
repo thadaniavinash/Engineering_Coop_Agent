@@ -7,7 +7,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 30.0
+   "seconds": 30.1
   },
   {
    "name": "AECOM",
@@ -16,7 +16,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 3.3
+   "seconds": 3.4
   },
   {
    "name": "ATS Corporation",
@@ -25,7 +25,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 9.1
+   "seconds": 9.5
   },
   {
    "name": "BWXT",
@@ -34,7 +34,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 8.5
+   "seconds": 8.3
   },
   {
    "name": "Bombardier",
@@ -49,10 +49,10 @@
    "name": "Celestica",
    "type": "successfactors",
    "status": "ok",
-   "found": 23,
-   "kept": 23,
+   "found": 22,
+   "kept": 22,
    "message": "",
-   "seconds": 33.0
+   "seconds": 35.2
   },
   {
    "name": "Claude weekly discovery",
@@ -69,7 +69,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 8.4
+   "seconds": 7.4
   },
   {
    "name": "Hatch",
@@ -78,7 +78,7 @@
    "found": 2,
    "kept": 2,
    "message": "",
-   "seconds": 16.2
+   "seconds": 16.4
   },
   {
    "name": "Honeywell",
@@ -87,7 +87,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 7.0
+   "seconds": 6.7
   },
   {
    "name": "Hydro One",
@@ -96,7 +96,16 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 5.4
+   "seconds": 5.8
+  },
+  {
+   "name": "Job Bank Canada",
+   "type": "jobbank",
+   "status": "ok",
+   "found": 7,
+   "kept": 3,
+   "message": "",
+   "seconds": 109.3
   },
   {
    "name": "Kepler Communications",
@@ -105,7 +114,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "name": "Kinectrics",
@@ -123,7 +132,7 @@
    "found": 1,
    "kept": 1,
    "message": "",
-   "seconds": 6.3
+   "seconds": 6.4
   },
   {
    "name": "Multimatic",
@@ -132,7 +141,7 @@
    "found": 5,
    "kept": 4,
    "message": "",
-   "seconds": 12.3
+   "seconds": 12.2
   },
   {
    "name": "Nexteer Automotive",
@@ -150,16 +159,16 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 5.3
+   "seconds": 5.6
   },
   {
    "name": "Procter & Gamble",
    "type": "phenom",
    "status": "ok",
-   "found": 1,
-   "kept": 1,
+   "found": 3,
+   "kept": 2,
    "message": "",
-   "seconds": 31.8
+   "seconds": 33.0
   },
   {
    "name": "Stantec",
@@ -177,7 +186,7 @@
    "found": 2,
    "kept": 0,
    "message": "",
-   "seconds": 31.5
+   "seconds": 31.9
   },
   {
    "name": "Toronto Hydro",
@@ -186,7 +195,7 @@
    "found": 0,
    "kept": 0,
    "message": "",
-   "seconds": 5.4
+   "seconds": 5.6
   },
   {
    "name": "Adzuna (job aggregator)",
@@ -231,7 +240,7 @@
    "found": 0,
    "kept": 0,
    "message": "site refused access (HTTP 403)",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "AtkinsRéalis",
@@ -240,7 +249,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.3
+   "seconds": 18.2
   },
   {
    "name": "Bruce Power",
@@ -249,7 +258,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 33.9
+   "seconds": 19.4
   },
   {
    "name": "CAE",
@@ -267,7 +276,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.5
+   "seconds": 19.3
   },
   {
    "name": "GE Vernova",
@@ -276,7 +285,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.3
+   "seconds": 18.2
   },
   {
    "name": "General Motors Canada",
@@ -285,7 +294,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.2
+   "seconds": 18.3
   },
   {
    "name": "Honda Canada",
@@ -294,16 +303,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.4
-  },
-  {
-   "name": "Job Bank Canada",
-   "type": "jobbank",
-   "status": "error",
-   "found": 0,
-   "kept": 0,
-   "message": "ReadTimeout: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=25.0)",
-   "seconds": 117.0
+   "seconds": 19.3
   },
   {
    "name": "Johnson Controls",
@@ -312,7 +312,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.3
+   "seconds": 18.5
   },
   {
    "name": "Johnson Electric",
@@ -321,7 +321,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.4
+   "seconds": 19.3
   },
   {
    "name": "Magna International",
@@ -330,7 +330,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.6
+   "seconds": 19.4
   },
   {
    "name": "Mondelez International",
@@ -357,7 +357,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.4
+   "seconds": 19.3
   },
   {
    "name": "Stryker",
@@ -366,7 +366,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 19.7
+   "seconds": 18.3
   },
   {
    "name": "Toyota Canada",
@@ -375,7 +375,7 @@
    "found": 0,
    "kept": 0,
    "message": "HTTPError: HTTP 429",
-   "seconds": 18.3
+   "seconds": 18.2
   },
   {
    "name": "Toyota Canada (co-op site)",
@@ -401,7 +401,7 @@
    "status": "undetected",
    "found": 0,
    "kept": 0,
-   "message": "Couldn't tell which careers system this site uses, so it's listed under 'Check by hand'."
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c"
   },
   {
    "name": "Alectra Utilities",
