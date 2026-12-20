@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:42-05:00",
+ "generated": "2026-12-20T10:58-05:00",
  "jobs": [
   {
    "id": "ca767fe7f3c2",
@@ -43,7 +43,7 @@
    "missed": 0,
    "active": true,
    "is_new": false,
-   "score": 95
+   "score": 94
   },
   {
    "id": "9655698479c2",
@@ -549,7 +549,7 @@
    "missed": 0,
    "active": true,
    "is_new": false,
-   "score": 75
+   "score": 74
   },
   {
    "id": "92b73d4500f5",
@@ -669,7 +669,7 @@
    "deadline": null,
    "snippet": "Magellan Aerospace is a global, integrated aerospace company that provides complex assemblies and systems solutions to aircraft and engine manufacturers, and defence and space agencies worldwide. At Magellan we have over 80 years of collective knowledge and experience in the aerospace industry, and believe one truth: People create value. Employees are our greatest resource in working towards a successful future, and together we build professional relationships that thrive. We know that personal development is fundamental to the success of every individual and invest in our employees. When you are part of Magellan, you are part of the team! Position Summary Magellan Aerospace, Mississauga has",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -714,48 +714,6 @@
    "active": true,
    "is_new": false,
    "score": 72
-  },
-  {
-   "id": "eb016df983cd",
-   "title": "Student Intern, Industrial Engineering Associate",
-   "company": "Celestica",
-   "sector": "Electronics manufacturing",
-   "url": "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-Industrial-Engineering-Associate-ON/1452651333/",
-   "source": "Celestica",
-   "source_type": "successfactors",
-   "city": null,
-   "location": "Remote Employee Canada, ON, CA",
-   "region": "ontario",
-   "km": null,
-   "mode": "Hybrid",
-   "term": "16",
-   "term_months": [
-    16
-   ],
-   "start": "2027-05",
-   "pay": [
-    23.0,
-    30.0
-   ],
-   "kw": [
-    "Mechanical Engineering",
-    "Design",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD"
-   ],
-   "match": 0.62,
-   "citizen": false,
-   "posted": "2026-11-27",
-   "deadline": null,
-   "snippet": "Req ID: 141387 Remote Position: Yes Region: Americas Country: Canada State/Province: Ontario City: Remote Employee Canada 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working wi",
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-12-19",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 70
   },
   {
    "id": "b2f79f8a7a62",
@@ -839,6 +797,48 @@
    "is_new": false,
    "score": 70,
    "missed_on": "2026-12-19"
+  },
+  {
+   "id": "eb016df983cd",
+   "title": "Student Intern, Industrial Engineering Associate",
+   "company": "Celestica",
+   "sector": "Electronics manufacturing",
+   "url": "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-Industrial-Engineering-Associate-ON/1452651333/",
+   "source": "Celestica",
+   "source_type": "successfactors",
+   "city": null,
+   "location": "Remote Employee Canada, ON, CA",
+   "region": "ontario",
+   "km": null,
+   "mode": "Hybrid",
+   "term": "16",
+   "term_months": [
+    16
+   ],
+   "start": "2027-05",
+   "pay": [
+    23.0,
+    30.0
+   ],
+   "kw": [
+    "Mechanical Engineering",
+    "Design",
+    "Manufacturing"
+   ],
+   "skills": [
+    "CAD"
+   ],
+   "match": 0.62,
+   "citizen": false,
+   "posted": "2026-11-27",
+   "deadline": null,
+   "snippet": "Req ID: 141387 Remote Position: Yes Region: Americas Country: Canada State/Province: Ontario City: Remote Employee Canada 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working wi",
+   "first_seen": "2026-10-29",
+   "last_seen": "2026-12-19",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 69
   },
   {
    "id": "0dff9a835010",
@@ -1207,7 +1207,7 @@
    "missed": 0,
    "active": true,
    "is_new": false,
-   "score": 62
+   "score": 61
   },
   {
    "id": "ad0ca194506a",
@@ -1435,7 +1435,7 @@
    "deadline": null,
    "snippet": "Key Responsibilities: Assist in solving maintenance related problems with minimum interruption to production. Perform all maintenance and repair work in either the plant or grounds as assigned. Ensure all weld quality specifications are met, by continuously monitoring the weld processes on the equipment assigned. Troubleshoot all aspects of the weld process as required. Assist in maintaining up to date documentation of all equipment. This includes documenting all of the changes to the equipment in MVP. Actively participate in the Preventative Maintenance Program, and down time reduction process. This includes following the PMP schedule and completing the PMP checklists. Participate in develo",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -1470,46 +1470,6 @@
    "deadline": null,
    "snippet": "Job Description Summary Addressing the climate crisis is an urgent global priority, and at GE Vernova, we take our responsibility seriously. That is the singular mission of GE Vernova: to continue electrifying the world while simultaneously working to help decarbonize it. Innovation Are you passionate about innovation? Are you excited at the opportunity to electrify and decarbonize the world? We operate with a founder’s mindset. We deliver innovation with passion, speed, and courage. We continuously challenge our thinking and are empowered to dream big and take smart risks. As a student of the materials management team, you will be an active contributor to the planning, procurement, material",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-15",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 58
-  },
-  {
-   "id": "d5812ffbf200",
-   "title": "Field Engineer Intern",
-   "company": "GE Vernova",
-   "sector": "Energy equipment",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Field-Engineer-Intern_R5054427-2",
-   "source": "GE Vernova",
-   "source_type": "workday",
-   "city": null,
-   "location": "",
-   "region": "unknown",
-   "km": null,
-   "mode": "Remote",
-   "term": "12",
-   "term_months": [
-    8,
-    12
-   ],
-   "start": "unclear",
-   "pay": null,
-   "kw": [
-    "Mechanical Engineering",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD"
-   ],
-   "match": 0.62,
-   "citizen": false,
-   "posted": "2026-11-05",
-   "deadline": null,
-   "snippet": "Job Description Summary Engineering Co-op Placement - 8-12 Month Duration Job Description The Field Intern, after completing health and safety training, will learn the fundamentals of FieldCore Turbine and Generator products under the Guidance of experienced Field supervisors/Engineers/TFAs. This role will assist with variety of engineering projects of varying sizes and scope under direct supervision. Essential Duties & Responsibilities: Undergo training to learn the fundamentals of the Turbines and Generator product lines as well as completing the required environment, health and safety training that is Pre-requisite to visiting sites Develop skill in the use of Field Core web-based applica",
-   "first_seen": "2026-10-12",
    "last_seen": "2026-11-15",
    "missed": 0,
    "active": true,
@@ -1624,6 +1584,46 @@
    "is_new": false,
    "score": 58,
    "missed_on": "2026-12-10"
+  },
+  {
+   "id": "d5812ffbf200",
+   "title": "Field Engineer Intern",
+   "company": "GE Vernova",
+   "sector": "Energy equipment",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Field-Engineer-Intern_R5054427-2",
+   "source": "GE Vernova",
+   "source_type": "workday",
+   "city": null,
+   "location": "",
+   "region": "unknown",
+   "km": null,
+   "mode": "Remote",
+   "term": "12",
+   "term_months": [
+    8,
+    12
+   ],
+   "start": "unclear",
+   "pay": null,
+   "kw": [
+    "Mechanical Engineering",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [
+    "CAD"
+   ],
+   "match": 0.62,
+   "citizen": false,
+   "posted": "2026-11-05",
+   "deadline": null,
+   "snippet": "Job Description Summary Engineering Co-op Placement - 8-12 Month Duration Job Description The Field Intern, after completing health and safety training, will learn the fundamentals of FieldCore Turbine and Generator products under the Guidance of experienced Field supervisors/Engineers/TFAs. This role will assist with variety of engineering projects of varying sizes and scope under direct supervision. Essential Duties & Responsibilities: Undergo training to learn the fundamentals of the Turbines and Generator product lines as well as completing the required environment, health and safety training that is Pre-requisite to visiting sites Develop skill in the use of Field Core web-based applica",
+   "first_seen": "2026-10-12",
+   "last_seen": "2026-11-15",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 57
   },
   {
    "id": "29a638ef3a0d",
@@ -2674,7 +2674,7 @@
    "deadline": null,
    "snippet": "Requisition ID: 103640 Job Category: Engineering Location: Johannesburg, Gauteng, South Africa Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Join our Project Delivery Group (PDG), a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies, ",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -2862,10 +2862,11 @@
    "snippet": "Job Location GRTR TORONTO FULFILLMENT CTR Job Description Would you like to gain experience, grow & develop your skills at one of Canada’s Top 100 Employers for Young People (2026)? We are currently hiring for a paid apprenticeship/co-op in Product Supply at our Greater Toronto Fulfillment Centre in Brantford, ON. This is a full-time, paid 16-week apprenticeship/co-op from January to April 2027 for students currently enrolled in a college program. This position is 40 hours per week, Monday-Friday. What does the work look like? During your work term, you will participate in a structured apprenticeship program designed to build your technical capabilities through classroom learning, hands-on e",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-19",
-   "missed": 0,
+   "missed": 1,
    "active": true,
    "is_new": false,
-   "score": 52
+   "score": 52,
+   "missed_on": "2026-12-20"
   },
   {
    "id": "df6147daadbc",
@@ -3003,7 +3004,7 @@
    "deadline": null,
    "snippet": "Key Responsibilities: Assist Manufacturing Engineers to prepare and maintain manufacturing bills of materials for all products, i.e. parent component relationship, part numbers, and quantity per, at 98% accuracy level. Track and co-ordinate with Scheduling, Tooling and QC the proper timing of ECN's to ensure proper timing and production at required engineering level. Prepare and maintain part-numbering system and assign part numbers to raw materials, components, subassemblies and assemblies as required, following the form-fit-function rules. Assist Manufacturing Engineers to develop and maintain; plant and equipment layouts, manufacturing flow charts, process plans, production standards, eng",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -3040,7 +3041,7 @@
    "deadline": null,
    "snippet": "Position Overview Multimatic is always interested in connecting with motivated students who are pursuing a career in engineering. We are accepting resumes from students interested in potential engineering internship opportunities at our New Haven facility. This posting is intended to establish a pool of interested candidates for future opportunities as they become available. If you are looking to gain hands-on experience in a fast-paced manufacturing environment, we encourage you to submit your resume for consideration. Qualifications - Currently pursuing a degree in Mechanical Engineering, Manufacturing Engineering, or a related field. - **CAD experience is required.** - Strong mechanical a",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -3439,11 +3440,11 @@
    "snippet": "Company Overview: Multimatic Niche Vehicles North America (MNVNA) is the exclusive production facility of the Ford Mustang GTD. Previous assembly programs have been Ford GT, GT Mk II, GT Mk IV supercars and the Ford Bronco DR racing truck. Position Overview: This position is for a 6-month co-op term, starting January 2027. The IT Co-Op Student will play a key role in providing support for all areas of IT. You will be responsible for system updates, troubleshooting problems, and providing hands-on support for IT issues within our organization. The ideal candidate will be detail-oriented, thorough, and organized. Key Responsibilities: Provide technical assistance to end users in an office/plan",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-18",
-   "missed": 1,
+   "missed": 2,
    "active": true,
    "is_new": false,
    "score": 49,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "d768e1ddbf4c",
@@ -4520,39 +4521,6 @@
    "score": 43
   },
   {
-   "id": "e150cc06ce68",
-   "title": "GE Vernova Technical Field Advisor Intern - 2027",
-   "company": "GE Vernova",
-   "sector": "Energy equipment",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-3",
-   "source": "GE Vernova",
-   "source_type": "workday",
-   "city": null,
-   "location": "Remote",
-   "region": "unknown",
-   "km": null,
-   "mode": "Remote",
-   "term": "unclear",
-   "term_months": [],
-   "start": "2027-06",
-   "pay": null,
-   "kw": [
-    "Mechanical Engineering"
-   ],
-   "skills": [],
-   "match": 0.2,
-   "citizen": false,
-   "posted": "2026-11-10",
-   "deadline": "2026-12-31",
-   "snippet": "Job Description Summary The GE Vernova Steam Power Nuclear Services team is hiring Technical Field Advisor Interns. This internship is an 8-week program designed to give interns exposure to the day to day operations of a Technical Field Advisor (TFA) supporting the installed base of GE Vernova Steam Turbines throughout the Nuclear fleet of North America. A Technical Field Advisor (TFA) serves as GE Vernova’s on-site technical representative during outages performing maintenance activities, inspections, upgrades, and troubleshooting efforts. The primary responsibility of a TFA is to ensure GE Vernova scope is performed according to technical requirements, procedures, safety expectations, and ",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-15",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 43
-  },
-  {
    "id": "afd3fa43a72a",
    "title": "GE Vernova Wind Services Sourcing Internship - Summer 2027",
    "company": "GE Vernova",
@@ -4898,6 +4866,39 @@
    "score": 43
   },
   {
+   "id": "e150cc06ce68",
+   "title": "GE Vernova Technical Field Advisor Intern - 2027",
+   "company": "GE Vernova",
+   "sector": "Energy equipment",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-3",
+   "source": "GE Vernova",
+   "source_type": "workday",
+   "city": null,
+   "location": "Remote",
+   "region": "unknown",
+   "km": null,
+   "mode": "Remote",
+   "term": "unclear",
+   "term_months": [],
+   "start": "2027-06",
+   "pay": null,
+   "kw": [
+    "Mechanical Engineering"
+   ],
+   "skills": [],
+   "match": 0.2,
+   "citizen": false,
+   "posted": "2026-11-10",
+   "deadline": "2026-12-31",
+   "snippet": "Job Description Summary The GE Vernova Steam Power Nuclear Services team is hiring Technical Field Advisor Interns. This internship is an 8-week program designed to give interns exposure to the day to day operations of a Technical Field Advisor (TFA) supporting the installed base of GE Vernova Steam Turbines throughout the Nuclear fleet of North America. A Technical Field Advisor (TFA) serves as GE Vernova’s on-site technical representative during outages performing maintenance activities, inspections, upgrades, and troubleshooting efforts. The primary responsibility of a TFA is to ensure GE Vernova scope is performed according to technical requirements, procedures, safety expectations, and ",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-15",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 42
+  },
+  {
    "id": "8b92b3c99ce9",
    "title": "Intern, Mechanical Engineering",
    "company": "Stryker",
@@ -5206,7 +5207,7 @@
    "deadline": null,
    "snippet": "Job Location CINCINNATI GENERAL OFFICES Job Description P&G is the largest consumer packaged goods company in the world. We have operations in over 75 countries, with 65 trusted brands that improve lives for 5 billion consumers worldwide. This brings many advantages, including the opportunity for our employees to enjoy a diverse and rewarding lifelong career filled with new and exciting challenges. We give you the tools to become a world class leader! P&G is recognized as one of the Top Companies for Executive Women, Fast Company Best Workplace for Innovators, and as one of the Most Reputable Companies by both Forbes and Fortune. How would you like to spend your summer on a dynamic team supp",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -5387,7 +5388,7 @@
    "deadline": null,
    "snippet": "Requisition ID: 101631 Job Category: Engineering Location: Belo Horizonte, Minas Gerais, Brazil Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Join our Project Delivery Group (PDG), a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies,",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -6124,50 +6125,6 @@
    "missed": 17,
    "active": false,
    "is_new": false,
-   "score": 80,
-   "missed_on": "2026-12-19"
-  },
-  {
-   "id": "52225c31569c",
-   "title": "Student Intern, Customer Material Pricing Analyst",
-   "company": "Celestica",
-   "sector": "Electronics manufacturing",
-   "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Customer-Material-Pricing-Analyst-ON/1442066333/",
-   "source": "Celestica",
-   "source_type": "successfactors",
-   "city": "Toronto",
-   "location": "Toronto",
-   "region": "ontario",
-   "km": 46,
-   "mode": "Hybrid",
-   "term": "16",
-   "term_months": [
-    16
-   ],
-   "start": "2027-05",
-   "pay": [
-    23.0,
-    30.0
-   ],
-   "kw": [
-    "Mechanical Engineering",
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD"
-   ],
-   "match": 0.82,
-   "citizen": false,
-   "posted": "2026-10-28",
-   "deadline": null,
-   "snippet": "Req ID: 140997 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
-   "first_seen": "2026-09-29",
-   "last_seen": "2026-11-19",
-   "missed": 28,
-   "active": false,
-   "is_new": false,
    "score": 79,
    "missed_on": "2026-12-19"
   },
@@ -6250,11 +6207,11 @@
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09",
-   "missed": 9,
+   "missed": 10,
    "active": false,
    "is_new": false,
    "score": 77,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "1da4cee8d9e5",
@@ -6298,11 +6255,11 @@
    "snippet": "Drafting Co-op Student (Summer 2027) About Us Ready to kickstart your career in one of Canada’s rapidly growing industries? Join Kinectrics, a company that takes pride in being consistently ranked as one of the best places to work in the nuclear and energy sector, where purpose and people mean as much as innovation and growth. Since 2023, Kinectrics has employed over 200 students, providing them with the opportunity to grow and make a meaningful impact. Being recognized as Best Co-op Employer of the Year and recipient of the University of Waterloo Award for Next Generation Employment Innovation reflects our commitment to developing the next generation of talent. Shape Your Career With Kinect",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-09",
-   "missed": 9,
+   "missed": 10,
    "active": false,
    "is_new": false,
-   "score": 77,
-   "missed_on": "2026-12-19"
+   "score": 76,
+   "missed_on": "2026-12-20"
   },
   {
    "id": "7dfa3d5e778a",
@@ -6466,11 +6423,11 @@
    "snippet": "Mechanical/Metallurgical Engineering Co-op Student (MMC) About Us Ready to kickstart your career in one of Canada’s rapidly growing industries? Join Kinectrics, a company that takes pride in being consistently ranked as one of the best places to work in the nuclear and energy sector, where purpose and people mean as much as innovation and growth. Since 2023, Kinectrics has employed over 200 students, providing them with the opportunity to grow and make a meaningful impact. Being recognized as Best Co-op Employer of the Year and recipient of the University of Waterloo Award for Next Generation Employment Innovation reflects our commitment to developing the next generation of talent. Shape You",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-10",
-   "missed": 8,
+   "missed": 9,
    "active": false,
    "is_new": false,
    "score": 74,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "c889b5e53a53",
@@ -6551,54 +6508,11 @@
    "snippet": "Engineering Co-op Student – Process Controls (Winter 2027) About Us Ready to kickstart your career in one of Canada’s rapidly growing industries? Join Kinectrics, a company that takes pride in being consistently ranked as one of the best places to work in the nuclear and energy sector, where purpose and people mean as much as innovation and growth. Since 2023, Kinectrics has employed over 200 students, providing them with the opportunity to grow and make a meaningful impact. Being recognized as Best Co-op Employer of the Year and recipient of the University of Waterloo Award for Next Generation Employment Innovation reflects our commitment to developing the next generation of talent. Shape Y",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-06",
-   "missed": 12,
+   "missed": 13,
    "active": false,
    "is_new": false,
-   "score": 68,
-   "missed_on": "2026-12-19"
-  },
-  {
-   "id": "dd688f4db712",
-   "title": "intern",
-   "company": "BRC Group Inc.",
-   "sector": "Aggregator",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50845037?source=searchresults",
-   "source": "Job Bank Canada",
-   "source_type": "jobbank",
-   "city": "Halton Hills",
-   "location": "Halton Hills",
-   "region": "ontario",
-   "km": 59,
-   "mode": "On-site",
-   "term": "unclear",
-   "term_months": [],
-   "start": "unclear",
-   "pay": [
-    20.0,
-    22.0
-   ],
-   "kw": [
-    "SolidWorks",
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD",
-    "AutoCAD"
-   ],
-   "match": 0.84,
-   "citizen": false,
-   "posted": "2026-11-28",
-   "deadline": null,
-   "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on November 28, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supportin",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-11",
-   "missed": 6,
-   "active": false,
-   "is_new": false,
-   "score": 62,
-   "missed_on": "2026-12-19"
+   "score": 67,
+   "missed_on": "2026-12-20"
   },
   {
    "id": "679ec730194f",
@@ -6643,6 +6557,49 @@
    "missed_on": "2026-12-19"
   },
   {
+   "id": "dd688f4db712",
+   "title": "intern",
+   "company": "BRC Group Inc.",
+   "sector": "Aggregator",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50845037?source=searchresults",
+   "source": "Job Bank Canada",
+   "source_type": "jobbank",
+   "city": "Halton Hills",
+   "location": "Halton Hills",
+   "region": "ontario",
+   "km": 59,
+   "mode": "On-site",
+   "term": "unclear",
+   "term_months": [],
+   "start": "unclear",
+   "pay": [
+    20.0,
+    22.0
+   ],
+   "kw": [
+    "SolidWorks",
+    "Design",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [
+    "CAD",
+    "AutoCAD"
+   ],
+   "match": 0.84,
+   "citizen": false,
+   "posted": "2026-11-28",
+   "deadline": null,
+   "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on November 28, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supportin",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-11",
+   "missed": 6,
+   "active": false,
+   "is_new": false,
+   "score": 61,
+   "missed_on": "2026-12-19"
+  },
+  {
    "id": "82251d236d39",
    "title": "Manufacturing & Engineering Technical Co-Op - May 2027 Start",
    "company": "Procter & Gamble",
@@ -6676,11 +6633,11 @@
    "snippet": "Job Location Belleville Job Description Would you like to develop your engineering & technical skills as the next generation of leaders at one of Canada’s Top 100 Employers for Young People (2026)? Our Product Supply group is responsible for the manufacturing and delivery of all our products. It's the bread and butter of what makes P&G such a great company to work for. If you are passionate about inventing, developing, reapplying and delivering manufacturing processes and technologies, then this role is perfect for you. We are currently hiring for 4, 8 and 12 month co-ops, starting May 2027 at P&G’s largest Feminine Care products manufacturing site, located in Belleville, Ontario, where we m",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
-   "missed": 4,
+   "missed": 5,
    "active": false,
    "is_new": false,
    "score": 60,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "ca114846a906",
@@ -6763,49 +6720,6 @@
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-26",
    "missed": 20,
-   "active": false,
-   "is_new": false,
-   "score": 60,
-   "missed_on": "2026-12-19"
-  },
-  {
-   "id": "4d105faf87a2",
-   "title": "intern",
-   "company": "BRC Group Inc.",
-   "sector": "Aggregator",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50720856?source=searchresults",
-   "source": "Job Bank Canada",
-   "source_type": "jobbank",
-   "city": "Brampton",
-   "location": "Brampton",
-   "region": "ontario",
-   "km": 44,
-   "mode": "On-site",
-   "term": "unclear",
-   "term_months": [],
-   "start": "unclear",
-   "pay": [
-    20.0,
-    22.0
-   ],
-   "kw": [
-    "SolidWorks",
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD",
-    "AutoCAD"
-   ],
-   "match": 0.84,
-   "citizen": false,
-   "posted": "2026-10-30",
-   "deadline": null,
-   "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on October 30, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supporting",
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-11-19",
-   "missed": 27,
    "active": false,
    "is_new": false,
    "score": 60,
@@ -6898,49 +6812,6 @@
    "missed_on": "2026-12-19"
   },
   {
-   "id": "89da4a927d11",
-   "title": "intern",
-   "company": "BRC Group Inc.",
-   "sector": "Aggregator",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50724485?source=searchresults",
-   "source": "Job Bank Canada",
-   "source_type": "jobbank",
-   "city": "Halton Hills",
-   "location": "Halton Hills",
-   "region": "ontario",
-   "km": 59,
-   "mode": "On-site",
-   "term": "unclear",
-   "term_months": [],
-   "start": "unclear",
-   "pay": [
-    20.0,
-    22.0
-   ],
-   "kw": [
-    "SolidWorks",
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD",
-    "AutoCAD"
-   ],
-   "match": 0.84,
-   "citizen": false,
-   "posted": "2026-10-30",
-   "deadline": null,
-   "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on October 30, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supporting",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-11-19",
-   "missed": 27,
-   "active": false,
-   "is_new": false,
-   "score": 59,
-   "missed_on": "2026-12-19"
-  },
-  {
    "id": "f35a4534f73e",
    "title": "Internship - Program Management 1",
    "company": "Celestica",
@@ -7008,11 +6879,11 @@
    "snippet": "As an Intern Bachelors Field Service Engineer here at Honeywell, you will gain hands-on experience and exposure to field service operations. You will have the opportunity to work on real projects, providing technical support and learning from experienced engineers. This role will help you develop your problem-solving skills and technical expertise in a practical setting. In this role, you will impact the success of our field service operations by supporting the team in troubleshooting and resolving technical issues, assisting in project execution, and contributing to customer satisfaction. At Honeywell, our people leaders play a critical role in developing and supporting our employees to hel",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24",
-   "missed": 23,
+   "missed": 24,
    "active": false,
    "is_new": false,
    "score": 51,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "3048f4390f52",
@@ -7082,11 +6953,11 @@
    "snippet": "As an Intern Bachelors Field Service Engineer here at Honeywell, you will gain hands-on experience and exposure to field service operations. You will have the opportunity to work on real projects, providing technical support and learning from experienced engineers. This role will help you develop your problem-solving skills and technical expertise in a practical setting. In this role, you will impact the success of our field service operations by supporting the team in troubleshooting and resolving technical issues, assisting in project execution, and contributing to customer satisfaction. At Honeywell, our people leaders play a critical role in developing and supporting our employees to hel",
    "first_seen": "2026-11-06",
    "last_seen": "2026-12-07",
-   "missed": 11,
+   "missed": 12,
    "active": false,
    "is_new": false,
    "score": 48,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "5baf4b4ea32f",
@@ -7120,11 +6991,11 @@
    "snippet": "As an Intern Bachelors Field Service Engineer here at Honeywell, you will gain hands-on experience and exposure to field service operations. You will have the opportunity to work on real projects, providing technical support and learning from experienced engineers. This role will help you develop your problem-solving skills and technical expertise in a practical setting. In this role, you will impact the success of our field service operations by supporting the team in troubleshooting and resolving technical issues, assisting in project execution, and contributing to customer satisfaction. At Honeywell, our people leaders play a critical role in developing and supporting our employees to hel",
    "first_seen": "2026-11-06",
    "last_seen": "2026-11-22",
-   "missed": 25,
+   "missed": 26,
    "active": false,
    "is_new": false,
    "score": 48,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "93fa59e26401",
@@ -7159,11 +7030,11 @@
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-10",
-   "missed": 8,
+   "missed": 9,
    "active": false,
    "is_new": false,
    "score": 47,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "1698711beb49",
@@ -7203,11 +7074,11 @@
    "snippet": "Engineering Co-op Student – Inspection & Maintenance Systems (Winter 2027) About Us Ready to kickstart your career in one of Canada’s rapidly growing industries? Join Kinectrics, a company that takes pride in being consistently ranked as one of the best places to work in the nuclear and energy sector, where purpose and people mean as much as innovation and growth. Since 2023, Kinectrics has employed over 200 students, providing them with the opportunity to grow and make a meaningful impact. Being recognized as Best Co-op Employer of the Year and recipient of the University of Waterloo Award for Next Generation Employment Innovation reflects our commitment to developing the next generation of",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-29",
-   "missed": 18,
+   "missed": 19,
    "active": false,
    "is_new": false,
    "score": 47,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "bb9c8d8d7a59",
@@ -7239,11 +7110,11 @@
    "snippet": "Key Responsibilities: Work closely with the quality, process engineering, and production departments to support program launches and current production activities. Assist in the physical inspection, testing, labeling and packing of prototype parts. Assist in the physical inspection and testing of production parts. Assist in checking parts on stamping, weld and final check fixtures including preparing data obtained for reports. Assist on assembly lines as needed for both regular production and launch builds. Assist Quality Engineers in GM EPC & Ford FIREWALL (Early Production Containment). Assist Quality Engineers in customer concern sort and containment activities. Complete test data entry a",
    "first_seen": "2026-09-29",
    "last_seen": "2026-12-15",
-   "missed": 4,
+   "missed": 5,
    "active": false,
    "is_new": false,
    "score": 45,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "6924697ac5f6",
@@ -7277,11 +7148,11 @@
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09",
-   "missed": 9,
+   "missed": 10,
    "active": false,
    "is_new": false,
    "score": 45,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "903262940a01",
@@ -7311,11 +7182,11 @@
    "snippet": "Key Responsibilities: Collaborating with stakeholders to identify and document software application requirements. Designing application architecture, considering scalability, performance, and security aspects. Writing clean, efficient code using relevant programming languages and frameworks. Performing unit, integration, and system testing to identify and resolve bugs. Deploying applications to production environments. Providing ongoing maintenance, resolving production issues, and addressing user concerns. Creating clear and concise technical documentation for applications. Monitoring application performance and identifying areas for improvement. Basic Requirements: Currently enrolled in a ",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-15",
-   "missed": 4,
+   "missed": 5,
    "active": false,
    "is_new": false,
    "score": 44,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "8a3acbe2ba04",
@@ -7345,11 +7216,11 @@
    "snippet": "Requisition ID: 102664 Job Category: Campus Location: Mississauga, ON, Canada Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Join our Project Delivery Group (PDG), a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies, asset building an",
    "first_seen": "2026-10-23",
    "last_seen": "2026-11-29",
-   "missed": 18,
+   "missed": 19,
    "active": false,
    "is_new": false,
    "score": 36,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "30b67df0049b",
@@ -7379,11 +7250,11 @@
    "snippet": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office Job Description When you’re part of Thermo Fisher Scientific, you’ll do challenging work and be part of a team that values performance, quality, and innovation. As part of a successful, growing global organization, you will be encouraged to perform at your best. We give our people the resources and opportunities to make meaningful contributions to the world. The Team Our Supplier Quality team focuses on ensuring supplier performance, product quality, and supply chain reliability. We work closely with suppliers and internal teams to identify risks, resolve quality issues, and drive continuous improvement. The Position Are you a ",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-10",
-   "missed": 8,
+   "missed": 9,
    "active": false,
    "is_new": false,
    "score": 35,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "d62f4bedb534",
@@ -7454,11 +7325,11 @@
    "snippet": "As an Intern Bachelors Field Service Engineer here at Honeywell, you will gain hands-on experience and exposure to field service operations. You will have the opportunity to work on real projects, providing technical support and learning from experienced engineers. This role will help you develop your problem-solving skills and technical expertise in a practical setting. In this role, you will impact the success of our field service operations by supporting the team in troubleshooting and resolving technical issues, assisting in project execution, and contributing to customer satisfaction. At Honeywell, our people leaders play a critical role in developing and supporting our employees to hel",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03",
-   "missed": 15,
+   "missed": 16,
    "active": false,
    "is_new": false,
    "score": 33,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "32c089af8ec3",
@@ -7490,11 +7361,11 @@
    "snippet": "Requisition ID: 102186 Job Category: Campus Location: Mississauga, ON, Canada Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Our Project Delivery Group (PDG) is a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies, asset building and o",
    "first_seen": "2026-10-08",
    "last_seen": "2026-11-29",
-   "missed": 18,
+   "missed": 19,
    "active": false,
    "is_new": false,
    "score": 29,
-   "missed_on": "2026-12-19"
+   "missed_on": "2026-12-20"
   },
   {
    "id": "4ae7f4dfb80a",
