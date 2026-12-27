@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:46-05:00",
+ "generated": "2026-12-27T12:17-05:00",
  "jobs": [
   {
    "id": "ca767fe7f3c2",
@@ -39,7 +39,7 @@
    "deadline": null,
    "snippet": "​Req ID: 141062 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -84,7 +84,7 @@
    "deadline": null,
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -127,7 +127,7 @@
    "deadline": null,
    "snippet": "​Req ID: 141060 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -169,11 +169,53 @@
    "deadline": null,
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
-   "score": 85
+   "score": 84
+  },
+  {
+   "id": "e8f8045690d7",
+   "title": "Student Intern, Planning Associate",
+   "company": "Celestica",
+   "sector": "Electronics manufacturing",
+   "url": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Planning-Associate-ON/1443371833/",
+   "source": "Celestica",
+   "source_type": "successfactors",
+   "city": "Newmarket",
+   "location": "Newmarket",
+   "region": "ontario",
+   "km": 0,
+   "mode": "Hybrid",
+   "term": "16",
+   "term_months": [
+    16
+   ],
+   "start": "2027-05",
+   "pay": [
+    23.0,
+    30.0
+   ],
+   "kw": [
+    "Design",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [
+    "CAD"
+   ],
+   "match": 0.62,
+   "citizen": true,
+   "posted": "2026-12-27",
+   "deadline": null,
+   "snippet": "​Req ID: 141102 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
+   "first_seen": "2026-10-01",
+   "last_seen": "2026-12-27",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 82
   },
   {
    "id": "1830e9d67ca9",
@@ -211,7 +253,7 @@
    "deadline": null,
    "snippet": "​Req ID: 141061 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -253,7 +295,7 @@
    "deadline": null,
    "snippet": "​Req ID: 141269 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -295,49 +337,7 @@
    "deadline": null,
    "snippet": "​Req ID: 141211 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-26",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 79
-  },
-  {
-   "id": "e8f8045690d7",
-   "title": "Student Intern, Planning Associate",
-   "company": "Celestica",
-   "sector": "Electronics manufacturing",
-   "url": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Planning-Associate-ON/1443371833/",
-   "source": "Celestica",
-   "source_type": "successfactors",
-   "city": "Newmarket",
-   "location": "Newmarket",
-   "region": "ontario",
-   "km": 0,
-   "mode": "Hybrid",
-   "term": "16",
-   "term_months": [
-    16
-   ],
-   "start": "2027-05",
-   "pay": [
-    23.0,
-    30.0
-   ],
-   "kw": [
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD"
-   ],
-   "match": 0.62,
-   "citizen": true,
-   "posted": "2026-11-28",
-   "deadline": null,
-   "snippet": "​Req ID: 141102 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
-   "first_seen": "2026-10-01",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -380,7 +380,7 @@
    "deadline": null,
    "snippet": "Req ID: 141031 Remote Position: Yes Region: Americas Country: Canada State/Province: Ontario City: Remote Employee Canada 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working wi",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -422,7 +422,7 @@
    "deadline": null,
    "snippet": "Req ID: 142653 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’s l",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -464,7 +464,7 @@
    "deadline": null,
    "snippet": "Req ID: 142513 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -506,7 +506,7 @@
    "deadline": null,
    "snippet": "Req ID: 142325 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -548,7 +548,7 @@
    "deadline": null,
    "snippet": "Req ID: 141006 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -590,7 +590,7 @@
    "deadline": null,
    "snippet": "Req ID: 142514 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -632,7 +632,7 @@
    "deadline": null,
    "snippet": "Req ID: 143261 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -674,7 +674,7 @@
    "deadline": null,
    "snippet": "Req ID: 141990 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -714,7 +714,7 @@
    "deadline": null,
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -755,7 +755,7 @@
    "deadline": null,
    "snippet": "Req ID: 142533 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’s",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -796,7 +796,7 @@
    "deadline": null,
    "snippet": "​Req ID: 141396 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the wo",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -877,7 +877,7 @@
    "deadline": null,
    "snippet": "Req ID: 141239 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -918,7 +918,7 @@
    "deadline": null,
    "snippet": "Req ID: 141346 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -959,7 +959,7 @@
    "deadline": null,
    "snippet": "Req ID: 142617 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -1204,7 +1204,7 @@
    "deadline": null,
    "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on November 28, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supportin",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -1436,7 +1436,7 @@
    "deadline": null,
    "snippet": "Key Responsibilities: Assist in solving maintenance related problems with minimum interruption to production. Perform all maintenance and repair work in either the plant or grounds as assigned. Ensure all weld quality specifications are met, by continuously monitoring the weld processes on the equipment assigned. Troubleshoot all aspects of the weld process as required. Assist in maintaining up to date documentation of all equipment. This includes documenting all of the changes to the equipment in MVP. Actively participate in the Preventative Maintenance Program, and down time reduction process. This includes following the PMP schedule and completing the PMP checklists. Participate in develo",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -2606,7 +2606,7 @@
    "deadline": null,
    "snippet": "Req ID: 140748 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’s l",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -2646,41 +2646,6 @@
    "active": true,
    "is_new": false,
    "score": 54
-  },
-  {
-   "id": "fee49814954f",
-   "title": "intern",
-   "company": "Bunge North America",
-   "sector": "Aggregator",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50961600?source=searchresults",
-   "source": "Job Bank Canada",
-   "source_type": "jobbank",
-   "city": null,
-   "location": "Nipawin (SK), ON",
-   "region": "ontario",
-   "km": null,
-   "mode": "On-site",
-   "term": "unclear",
-   "term_months": [],
-   "start": "unclear",
-   "pay": null,
-   "kw": [
-    "Mechanical Engineering",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [],
-   "match": 0.6,
-   "citizen": false,
-   "posted": "2026-12-18",
-   "deadline": null,
-   "snippet": "intern Title posted on CareersInFood.com - Operations Engineering Intern Co-op - Summer Posted on December 18, 2026 by Employer details Bunge North America Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details City : Nipawin State : Saskatchewan (CA-SK) Country : Canada (CA) Requisition Number : 50182 A Day in the Life:The Bunge Engineering Internship Program is looking for collaborative results oriented candidates with strong critical thinking and communication skills. The internship is designed to give you an understanding of the operations and p",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 53
   },
   {
    "id": "482c83ea34d6",
@@ -2822,7 +2787,42 @@
    "deadline": null,
    "snippet": "Requisition ID: 103640 Job Category: Engineering Location: Johannesburg, Gauteng, South Africa Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Join our Project Delivery Group (PDG), a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies, ",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 52
+  },
+  {
+   "id": "fee49814954f",
+   "title": "intern",
+   "company": "Bunge North America",
+   "sector": "Aggregator",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50961600?source=searchresults",
+   "source": "Job Bank Canada",
+   "source_type": "jobbank",
+   "city": null,
+   "location": "Nipawin (SK), ON",
+   "region": "ontario",
+   "km": null,
+   "mode": "On-site",
+   "term": "unclear",
+   "term_months": [],
+   "start": "unclear",
+   "pay": null,
+   "kw": [
+    "Mechanical Engineering",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [],
+   "match": 0.6,
+   "citizen": false,
+   "posted": "2026-12-18",
+   "deadline": null,
+   "snippet": "intern Title posted on CareersInFood.com - Operations Engineering Intern Co-op - Summer Posted on December 18, 2026 by Employer details Bunge North America Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details City : Nipawin State : Saskatchewan (CA-SK) Country : Canada (CA) Requisition Number : 50182 A Day in the Life:The Bunge Engineering Internship Program is looking for collaborative results oriented candidates with strong critical thinking and communication skills. The internship is designed to give you an understanding of the operations and p",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -2964,7 +2964,7 @@
    "deadline": null,
    "snippet": "Key Responsibilities: Assist Manufacturing Engineers to prepare and maintain manufacturing bills of materials for all products, i.e. parent component relationship, part numbers, and quantity per, at 98% accuracy level. Track and co-ordinate with Scheduling, Tooling and QC the proper timing of ECN's to ensure proper timing and production at required engineering level. Prepare and maintain part-numbering system and assign part numbers to raw materials, components, subassemblies and assemblies as required, following the form-fit-function rules. Assist Manufacturing Engineers to develop and maintain; plant and equipment layouts, manufacturing flow charts, process plans, production standards, eng",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -2999,7 +2999,7 @@
    "deadline": null,
    "snippet": "Req ID: 132610 Remote Position: No Region: Asia Country: Thailand State/Province: Chonburi City: Laem Chabang Summary Role Summary The Manager of Internal Controls & Compliance is a high-visibility, strategic leadership role. By designing, implementing, and monitoring the internal control environment in Celestica Thailand, you will act as the \" guardian of financial integrity ,\" ensuring strict adherence to Internal Controls and policies, SOX, local regulations, and BOI (Board of Investment) requirements. This role ensures all financial processes are compliant with company policies and acts as liaison between plant operations and corporate internal audit , ensuring that operational risks do ",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -3040,11 +3040,11 @@
    "snippet": "Job Location GRTR TORONTO FULFILLMENT CTR Job Description Would you like to gain experience, grow & develop your skills at one of Canada’s Top 100 Employers for Young People (2026)? We are currently hiring for a paid apprenticeship/co-op in Product Supply at our Greater Toronto Fulfillment Centre in Brantford, ON. This is a full-time, paid 16-week apprenticeship/co-op from January to April 2027 for students currently enrolled in a college program. This position is 40 hours per week, Monday-Friday. What does the work look like? During your work term, you will participate in a structured apprenticeship program designed to build your technical capabilities through classroom learning, hands-on e",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-25",
-   "missed": 1,
+   "missed": 2,
    "active": true,
    "is_new": false,
    "score": 51,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "bb1813fc906d",
@@ -3153,7 +3153,7 @@
    "deadline": null,
    "snippet": "Position Overview Multimatic is always interested in connecting with motivated students who are pursuing a career in engineering. We are accepting resumes from students interested in potential engineering internship opportunities at our New Haven facility. This posting is intended to establish a pool of interested candidates for future opportunities as they become available. If you are looking to gain hands-on experience in a fast-paced manufacturing environment, we encourage you to submit your resume for consideration. Qualifications - Currently pursuing a degree in Mechanical Engineering, Manufacturing Engineering, or a related field. - **CAD experience is required.** - Strong mechanical a",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -3403,77 +3403,7 @@
    "deadline": null,
    "snippet": "intern Title posted on CareersInFood.com - Quality Food Safety Intern Co-op - Summer Posted on December 18, 2026 by Employer details Bunge North America Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details City : Oakville State : Ontario (CA-ON) Country : Canada (CA) Requisition Number : 50185 A Day in the Life:This internship role will be focused on Quality & Food Safety.If you have a career interest in food science and quality assurance and the desire to gain hands on experience in a manufacturing facility, you should become our next Quality & F",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 49
-  },
-  {
-   "id": "7fc1b23fbcda",
-   "title": "Intern - ADAS Feature Owner",
-   "company": "Magna International",
-   "sector": "Automotive",
-   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Southfield-Michigan-US/Student---Engineering_R00235434",
-   "source": "Magna International",
-   "source_type": "workday",
-   "city": null,
-   "location": "Southfield, Michigan, US",
-   "region": "unknown",
-   "km": null,
-   "mode": "",
-   "term": "unclear",
-   "term_months": [],
-   "start": "unclear",
-   "pay": null,
-   "kw": [
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [],
-   "match": 0.6,
-   "citizen": true,
-   "posted": "2026-11-12",
-   "deadline": null,
-   "snippet": "Job descriptions may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Transforming mobility. Making automotive technology that is smarter, cleaner, safer and lighter. That’s what we’re passionate about at Magna Electronics",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-15",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 49
-  },
-  {
-   "id": "a139f9ae7cae",
-   "title": "Working Student - Digitalization",
-   "company": "Magna International",
-   "sector": "Automotive",
-   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Timisoara-RO/Working-Student---Digitalization_R00269760",
-   "source": "Magna International",
-   "source_type": "workday",
-   "city": null,
-   "location": "Timisoara, RO",
-   "region": "unknown",
-   "km": null,
-   "mode": "Hybrid",
-   "term": "unclear",
-   "term_months": [],
-   "start": "unclear",
-   "pay": null,
-   "kw": [
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [],
-   "match": 0.6,
-   "citizen": true,
-   "posted": "2026-11-12",
-   "deadline": null,
-   "snippet": "Job descriptions may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Transforming mobility. Making automotive technology that is smarter, cleaner, safer and lighter. That’s what we’re passionate about at Magna Electronics",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-15",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -3516,6 +3446,76 @@
    "is_new": false,
    "score": 49,
    "missed_on": "2026-12-10"
+  },
+  {
+   "id": "7fc1b23fbcda",
+   "title": "Intern - ADAS Feature Owner",
+   "company": "Magna International",
+   "sector": "Automotive",
+   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Southfield-Michigan-US/Student---Engineering_R00235434",
+   "source": "Magna International",
+   "source_type": "workday",
+   "city": null,
+   "location": "Southfield, Michigan, US",
+   "region": "unknown",
+   "km": null,
+   "mode": "",
+   "term": "unclear",
+   "term_months": [],
+   "start": "unclear",
+   "pay": null,
+   "kw": [
+    "Design",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [],
+   "match": 0.6,
+   "citizen": true,
+   "posted": "2026-11-12",
+   "deadline": null,
+   "snippet": "Job descriptions may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Transforming mobility. Making automotive technology that is smarter, cleaner, safer and lighter. That’s what we’re passionate about at Magna Electronics",
+   "first_seen": "2026-11-12",
+   "last_seen": "2026-11-15",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 48
+  },
+  {
+   "id": "a139f9ae7cae",
+   "title": "Working Student - Digitalization",
+   "company": "Magna International",
+   "sector": "Automotive",
+   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Timisoara-RO/Working-Student---Digitalization_R00269760",
+   "source": "Magna International",
+   "source_type": "workday",
+   "city": null,
+   "location": "Timisoara, RO",
+   "region": "unknown",
+   "km": null,
+   "mode": "Hybrid",
+   "term": "unclear",
+   "term_months": [],
+   "start": "unclear",
+   "pay": null,
+   "kw": [
+    "Design",
+    "Systems",
+    "Manufacturing"
+   ],
+   "skills": [],
+   "match": 0.6,
+   "citizen": true,
+   "posted": "2026-11-12",
+   "deadline": null,
+   "snippet": "Job descriptions may display in multiple languages based on your language selection. What we offer: At Magna, you can expect an engaging and dynamic environment where you can help to develop industry-leading automotive technologies. We invest in our employees, providing them with the support and resources they need to succeed. As a member of our global team, you can expect exciting, varied responsibilities as well as a wide range of development prospects. Because we believe that your career path should be as unique as you are. Group Summary: Transforming mobility. Making automotive technology that is smarter, cleaner, safer and lighter. That’s what we’re passionate about at Magna Electronics",
+   "first_seen": "2026-11-12",
+   "last_seen": "2026-11-15",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 48
   },
   {
    "id": "d768e1ddbf4c",
@@ -4369,43 +4369,6 @@
    "score": 45
   },
   {
-   "id": "598ea36fda5d",
-   "title": "Intern Consulting Application Engineer",
-   "company": "GE Vernova",
-   "sector": "Energy equipment",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Intern-Consulting-Application-Engineer_R5058654-1",
-   "source": "GE Vernova",
-   "source_type": "workday",
-   "city": null,
-   "location": "Zamudio",
-   "region": "unknown",
-   "km": null,
-   "mode": "On-site",
-   "term": "12",
-   "term_months": [
-    12
-   ],
-   "start": "unclear",
-   "pay": null,
-   "kw": [
-    "Systems"
-   ],
-   "skills": [
-    "MATLAB"
-   ],
-   "match": 0.22,
-   "citizen": false,
-   "posted": "2026-11-12",
-   "deadline": null,
-   "snippet": "Job Description Summary Are you curious about power systems and looking to start your career in one of the most exciting areas of the energy transition? Join our South Europe Consulting team at GE Vernova as a Protection & Control Engineer Intern based in our Zamudio / Bilbao ES office (Bizkaia), where you will support engineering activities that contribute to the reliability and digitalization of electrical grids across the region. In this internship, you will collaborate with experienced engineers on protection studies, relay setting calculations, DCS / CCS support, technical documentation, and real-time simulation (RTDS). You will become part of a dynamic, international team working on me",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-15",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 44
-  },
-  {
    "id": "a699fb9be020",
    "title": "Lean Manufacturing Intern-3",
    "company": "GE Vernova",
@@ -4516,6 +4479,43 @@
    "is_new": false,
    "score": 44,
    "missed_on": "2026-12-10"
+  },
+  {
+   "id": "598ea36fda5d",
+   "title": "Intern Consulting Application Engineer",
+   "company": "GE Vernova",
+   "sector": "Energy equipment",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Intern-Consulting-Application-Engineer_R5058654-1",
+   "source": "GE Vernova",
+   "source_type": "workday",
+   "city": null,
+   "location": "Zamudio",
+   "region": "unknown",
+   "km": null,
+   "mode": "On-site",
+   "term": "12",
+   "term_months": [
+    12
+   ],
+   "start": "unclear",
+   "pay": null,
+   "kw": [
+    "Systems"
+   ],
+   "skills": [
+    "MATLAB"
+   ],
+   "match": 0.22,
+   "citizen": false,
+   "posted": "2026-11-12",
+   "deadline": null,
+   "snippet": "Job Description Summary Are you curious about power systems and looking to start your career in one of the most exciting areas of the energy transition? Join our South Europe Consulting team at GE Vernova as a Protection & Control Engineer Intern based in our Zamudio / Bilbao ES office (Bizkaia), where you will support engineering activities that contribute to the reliability and digitalization of electrical grids across the region. In this internship, you will collaborate with experienced engineers on protection studies, relay setting calculations, DCS / CCS support, technical documentation, and real-time simulation (RTDS). You will become part of a dynamic, international team working on me",
+   "first_seen": "2026-11-12",
+   "last_seen": "2026-11-15",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 43
   },
   {
    "id": "40986687a2d7",
@@ -5244,44 +5244,6 @@
    "score": 40
   },
   {
-   "id": "6df58269ccea",
-   "title": "PLC Co-Op Student - Winter 2027",
-   "company": "Johnson Electric",
-   "sector": "Industrial manufacturing",
-   "url": "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Stratford/PLC-Co-Op-Student---Winter-2027_R00031419",
-   "source": "Johnson Electric",
-   "source_type": "workday",
-   "city": "Stratford",
-   "location": "Stratford",
-   "region": "ontario",
-   "km": 144,
-   "mode": "On-site",
-   "term": "unclear",
-   "term_months": [],
-   "start": "2027-01",
-   "pay": [
-    22.0,
-    25.0
-   ],
-   "kw": [
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [],
-   "match": 0.6,
-   "citizen": false,
-   "posted": "2026-11-13",
-   "deadline": null,
-   "snippet": "Join Our Team as a PLC Co-op at Johnson Electric! Location: Stratford, ON, Canada (onsite) Salary Range: $22–$25 per hour Vacancy Type: Student position Schedule: Full-time, co-op term Relocation: Not applicable Travel: Minimal As our next PLC Co-op , you’ll be part of the Maintenance team, supporting the design and development of control systems for new equipment while troubleshooting and modifying existing automation systems. Your knowledge of PLC programming, automation, and electrical controls will help support continuous improvement initiatives across our manufacturing operations. Why You’ll Love Working Here: Innovative Environment: Work on cutting-edge technologies and innovative proj",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-11-15",
-   "missed": 0,
-   "active": true,
-   "is_new": false,
-   "score": 39
-  },
-  {
    "id": "7c98d79485eb",
    "title": "Engineering Student",
    "company": "Magna International",
@@ -5359,33 +5321,38 @@
    "score": 39
   },
   {
-   "id": "9f715327c48d",
-   "title": "BR_2027 | NGP - NEW GRADUATE PROCESS - STUDENT PROGRAM",
-   "company": "Hatch",
-   "sector": "Engineering consulting",
-   "url": "https://jobs.hatch.com/job/Belo-Horizonte-BR_2027-NGP-NEW-GRADUATE-PROCESS-STUDENT-PROGRAM-Mina/1428509000/",
-   "source": "Hatch",
-   "source_type": "successfactors",
-   "city": null,
-   "location": "Belo Horizonte, Minas Gerais, BR",
-   "region": "unknown",
-   "km": null,
-   "mode": "",
+   "id": "6df58269ccea",
+   "title": "PLC Co-Op Student - Winter 2027",
+   "company": "Johnson Electric",
+   "sector": "Industrial manufacturing",
+   "url": "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Stratford/PLC-Co-Op-Student---Winter-2027_R00031419",
+   "source": "Johnson Electric",
+   "source_type": "workday",
+   "city": "Stratford",
+   "location": "Stratford",
+   "region": "ontario",
+   "km": 144,
+   "mode": "On-site",
    "term": "unclear",
    "term_months": [],
-   "start": "unclear",
-   "pay": null,
+   "start": "2027-01",
+   "pay": [
+    22.0,
+    25.0
+   ],
    "kw": [
-    "Systems"
+    "Design",
+    "Systems",
+    "Manufacturing"
    ],
    "skills": [],
-   "match": 0.2,
-   "citizen": true,
-   "posted": "2026-12-08",
+   "match": 0.6,
+   "citizen": false,
+   "posted": "2026-11-13",
    "deadline": null,
-   "snippet": "Requisition ID: 101631 Job Category: Engineering Location: Belo Horizonte, Minas Gerais, Brazil Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Join our Project Delivery Group (PDG), a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies,",
-   "first_seen": "2026-09-23",
-   "last_seen": "2026-12-26",
+   "snippet": "Join Our Team as a PLC Co-op at Johnson Electric! Location: Stratford, ON, Canada (onsite) Salary Range: $22–$25 per hour Vacancy Type: Student position Schedule: Full-time, co-op term Relocation: Not applicable Travel: Minimal As our next PLC Co-op , you’ll be part of the Maintenance team, supporting the design and development of control systems for new equipment while troubleshooting and modifying existing automation systems. Your knowledge of PLC programming, automation, and electrical controls will help support continuous improvement initiatives across our manufacturing operations. Why You’ll Love Working Here: Innovative Environment: Work on cutting-edge technologies and innovative proj",
+   "first_seen": "2026-10-28",
+   "last_seen": "2026-11-15",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -5427,6 +5394,39 @@
    "active": true,
    "is_new": false,
    "score": 38
+  },
+  {
+   "id": "9f715327c48d",
+   "title": "BR_2027 | NGP - NEW GRADUATE PROCESS - STUDENT PROGRAM",
+   "company": "Hatch",
+   "sector": "Engineering consulting",
+   "url": "https://jobs.hatch.com/job/Belo-Horizonte-BR_2027-NGP-NEW-GRADUATE-PROCESS-STUDENT-PROGRAM-Mina/1428509000/",
+   "source": "Hatch",
+   "source_type": "successfactors",
+   "city": null,
+   "location": "Belo Horizonte, Minas Gerais, BR",
+   "region": "unknown",
+   "km": null,
+   "mode": "",
+   "term": "unclear",
+   "term_months": [],
+   "start": "unclear",
+   "pay": null,
+   "kw": [
+    "Systems"
+   ],
+   "skills": [],
+   "match": 0.2,
+   "citizen": true,
+   "posted": "2026-12-08",
+   "deadline": null,
+   "snippet": "Requisition ID: 101631 Job Category: Engineering Location: Belo Horizonte, Minas Gerais, Brazil Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Join our Project Delivery Group (PDG), a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies,",
+   "first_seen": "2026-09-23",
+   "last_seen": "2026-12-27",
+   "missed": 0,
+   "active": true,
+   "is_new": false,
+   "score": 37
   },
   {
    "id": "0f4c49bc40a6",
@@ -5845,7 +5845,7 @@
    "deadline": null,
    "snippet": "intern Title posted on Talent.com - Engineering Intern - Structural EIT Posted on December 07, 2026 by Employer details Cementation Canada Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <p><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong>Location: </strong>North Bay, ON<br /><strong>Hybrid Work Schedule: </strong>Remote Option: Monday & Friday / In-Office: Tuesday, Wednesday, Thursday.<br /><strong>Job Type: </strong>Full Time, Permanent, 40HRs/WK.<br /><strong>Reports To: </strong>Lead Discipl",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -6030,7 +6030,7 @@
    "deadline": null,
    "snippet": "intern Title posted on Talent.com - Fleet and Facilities Intern (SS.27.11) Posted on December 01, 2026 by Employer details Norfolk County Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <p><strong>Located in the heart of Southwestern Ontario, Norfolk County is where big vision meets unlimited potential.</strong></p><p>As one of Ontario?s largest single-tier municipalities and home to over 70,000 people, Norfolk is bold, diverse, and proudly local - a municipality that thrives on innovation, collaboration, and connection. Here, you?ll find end",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "missed": 0,
    "active": true,
    "is_new": false,
@@ -6075,11 +6075,11 @@
    "snippet": "​Req ID: 141145 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
    "first_seen": "2026-09-25",
    "last_seen": "2026-12-08",
-   "missed": 16,
+   "missed": 17,
    "active": false,
    "is_new": false,
    "score": 91,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "4ad022e9a486",
@@ -6119,11 +6119,11 @@
    "snippet": "Req ID: 141282 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-11-06",
    "last_seen": "2026-11-30",
-   "missed": 23,
+   "missed": 24,
    "active": false,
    "is_new": false,
    "score": 79,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "9479529faab7",
@@ -6162,11 +6162,11 @@
    "snippet": "​Req ID: 140803 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
    "first_seen": "2026-09-23",
    "last_seen": "2026-11-27",
-   "missed": 26,
+   "missed": 27,
    "active": false,
    "is_new": false,
    "score": 77,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "e7a2f72f2562",
@@ -6204,11 +6204,11 @@
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09",
-   "missed": 16,
+   "missed": 17,
    "active": false,
    "is_new": false,
    "score": 76,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "1da4cee8d9e5",
@@ -6252,11 +6252,11 @@
    "snippet": "Drafting Co-op Student (Summer 2027) About Us Ready to kickstart your career in one of Canada’s rapidly growing industries? Join Kinectrics, a company that takes pride in being consistently ranked as one of the best places to work in the nuclear and energy sector, where purpose and people mean as much as innovation and growth. Since 2023, Kinectrics has employed over 200 students, providing them with the opportunity to grow and make a meaningful impact. Being recognized as Best Co-op Employer of the Year and recipient of the University of Waterloo Award for Next Generation Employment Innovation reflects our commitment to developing the next generation of talent. Shape Your Career With Kinect",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-09",
-   "missed": 16,
+   "missed": 17,
    "active": false,
    "is_new": false,
    "score": 76,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "7dfa3d5e778a",
@@ -6295,11 +6295,11 @@
    "snippet": "Req ID: 141177 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-11-06",
    "last_seen": "2026-12-04",
-   "missed": 20,
+   "missed": 21,
    "active": false,
    "is_new": false,
    "score": 75,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "fe32d7dbe566",
@@ -6333,11 +6333,11 @@
    "snippet": "​Req ID: 141071 Remote Position: No Region: Americas Country: Canada State/Province: Ontario City: Newmarket 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world’",
    "first_seen": "2026-10-06",
    "last_seen": "2026-11-27",
-   "missed": 26,
+   "missed": 27,
    "active": false,
    "is_new": false,
    "score": 75,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "3caa2a084266",
@@ -6376,11 +6376,11 @@
    "snippet": "Req ID: 141530 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-11",
-   "missed": 13,
+   "missed": 14,
    "active": false,
    "is_new": false,
    "score": 73,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "c3b648ec508f",
@@ -6420,11 +6420,11 @@
    "snippet": "Mechanical/Metallurgical Engineering Co-op Student (MMC) About Us Ready to kickstart your career in one of Canada’s rapidly growing industries? Join Kinectrics, a company that takes pride in being consistently ranked as one of the best places to work in the nuclear and energy sector, where purpose and people mean as much as innovation and growth. Since 2023, Kinectrics has employed over 200 students, providing them with the opportunity to grow and make a meaningful impact. Being recognized as Best Co-op Employer of the Year and recipient of the University of Waterloo Award for Next Generation Employment Innovation reflects our commitment to developing the next generation of talent. Shape You",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-10",
-   "missed": 15,
+   "missed": 16,
    "active": false,
    "is_new": false,
    "score": 73,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "49f6568e0767",
@@ -6463,11 +6463,11 @@
    "snippet": "Magellan Aerospace is a global, integrated aerospace company that provides complex assemblies and systems solutions to aircraft and engine manufacturers, and defence and space agencies worldwide. At Magellan we have over 80 years of collective knowledge and experience in the aerospace industry, and believe one truth: People create value. Employees are our greatest resource in working towards a successful future, and together we build professional relationships that thrive. We know that personal development is fundamental to the success of every individual and invest in our employees. When you are part of Magellan, you are part of the team! Position Summary Magellan Aerospace, Mississauga has",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-22",
-   "missed": 4,
+   "missed": 5,
    "active": false,
    "is_new": false,
    "score": 71,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "15a37ad1f215",
@@ -6505,11 +6505,11 @@
    "snippet": "​Req ID: 141450 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the worl",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-18",
-   "missed": 7,
+   "missed": 8,
    "active": false,
    "is_new": false,
-   "score": 70,
-   "missed_on": "2026-12-26"
+   "score": 69,
+   "missed_on": "2026-12-27"
   },
   {
    "id": "eb016df983cd",
@@ -6548,11 +6548,11 @@
    "snippet": "Req ID: 141387 Remote Position: Yes Region: Americas Country: Canada State/Province: Ontario City: Remote Employee Canada 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working wi",
    "first_seen": "2026-10-29",
    "last_seen": "2026-12-21",
-   "missed": 5,
+   "missed": 6,
    "active": false,
    "is_new": false,
    "score": 69,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "c889b5e53a53",
@@ -6590,11 +6590,11 @@
    "snippet": "Req ID: 141204 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-10-06",
    "last_seen": "2026-12-09",
-   "missed": 15,
+   "missed": 16,
    "active": false,
    "is_new": false,
    "score": 68,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "0dff9a835010",
@@ -6633,11 +6633,11 @@
    "snippet": "Req ID: 141353 Remote Position: Hybrid Region: Americas Country: Canada State/Province: Ontario City: Toronto 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working with the world",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "missed": 3,
+   "missed": 4,
    "active": false,
    "is_new": false,
    "score": 67,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "2f83e144bed3",
@@ -6676,11 +6676,11 @@
    "snippet": "Engineering Co-op Student – Process Controls (Winter 2027) About Us Ready to kickstart your career in one of Canada’s rapidly growing industries? Join Kinectrics, a company that takes pride in being consistently ranked as one of the best places to work in the nuclear and energy sector, where purpose and people mean as much as innovation and growth. Since 2023, Kinectrics has employed over 200 students, providing them with the opportunity to grow and make a meaningful impact. Being recognized as Best Co-op Employer of the Year and recipient of the University of Waterloo Award for Next Generation Employment Innovation reflects our commitment to developing the next generation of talent. Shape Y",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-06",
-   "missed": 19,
+   "missed": 20,
    "active": false,
    "is_new": false,
    "score": 67,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "44c9812136b5",
@@ -6719,11 +6719,11 @@
    "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on November 28, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supportin",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-19",
-   "missed": 6,
+   "missed": 7,
    "active": false,
    "is_new": false,
    "score": 61,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "679ec730194f",
@@ -6761,11 +6761,11 @@
    "snippet": "Req ID: 140928 Remote Position: Yes Region: Americas Country: Canada State/Province: Ontario City: Remote Employee Canada 16 Month Internship As a global technology leader, Celestica designs, engineers, and manufactures industry-leading products and services that drive customer success and market advancement. Headquartered in Toronto, Canada, we bring together over 33,000 employees across more than 45 sites in North America, Europe, and Asia. With deep expertise in design, engineering, manufacturing, supply chain management and platform solutions, Celestica enables critical data center infrastructure for AI, cloud, and hybrid cloud and advances technologies in high-growth markets. Working wi",
    "first_seen": "2026-09-25",
    "last_seen": "2026-11-27",
-   "missed": 26,
+   "missed": 27,
    "active": false,
    "is_new": false,
    "score": 61,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "dd688f4db712",
@@ -6804,11 +6804,11 @@
    "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on November 28, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supportin",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-11",
-   "missed": 12,
+   "missed": 13,
    "active": false,
    "is_new": false,
    "score": 61,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "82251d236d39",
@@ -6844,11 +6844,11 @@
    "snippet": "Job Location Belleville Job Description Would you like to develop your engineering & technical skills as the next generation of leaders at one of Canada’s Top 100 Employers for Young People (2026)? Our Product Supply group is responsible for the manufacturing and delivery of all our products. It's the bread and butter of what makes P&G such a great company to work for. If you are passionate about inventing, developing, reapplying and delivering manufacturing processes and technologies, then this role is perfect for you. We are currently hiring for 4, 8 and 12 month co-ops, starting May 2027 at P&G’s largest Feminine Care products manufacturing site, located in Belleville, Ontario, where we m",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-21",
-   "missed": 5,
+   "missed": 6,
    "active": false,
    "is_new": false,
    "score": 60,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "ca114846a906",
@@ -6887,54 +6887,11 @@
    "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on October 30, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supporting",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-28",
-   "missed": 24,
+   "missed": 25,
    "active": false,
    "is_new": false,
    "score": 60,
-   "missed_on": "2026-12-26"
-  },
-  {
-   "id": "117b711215d9",
-   "title": "intern",
-   "company": "BRC Group Inc.",
-   "sector": "Aggregator",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50768310?source=searchresults",
-   "source": "Job Bank Canada",
-   "source_type": "jobbank",
-   "city": "Brampton",
-   "location": "Brampton",
-   "region": "ontario",
-   "km": 44,
-   "mode": "On-site",
-   "term": "unclear",
-   "term_months": [],
-   "start": "unclear",
-   "pay": [
-    20.0,
-    22.0
-   ],
-   "kw": [
-    "SolidWorks",
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD",
-    "AutoCAD"
-   ],
-   "match": 0.84,
-   "citizen": false,
-   "posted": "2026-10-30",
-   "deadline": null,
-   "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on October 30, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supporting",
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-26",
-   "missed": 26,
-   "active": false,
-   "is_new": false,
-   "score": 60,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "392c58a4d18b",
@@ -6973,54 +6930,11 @@
    "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on October 30, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supporting",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
-   "missed": 25,
-   "active": false,
-   "is_new": false,
-   "score": 59,
-   "missed_on": "2026-12-26"
-  },
-  {
-   "id": "3dc5922d9227",
-   "title": "intern",
-   "company": "BRC Group Inc.",
-   "sector": "Aggregator",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50768050?source=searchresults",
-   "source": "Job Bank Canada",
-   "source_type": "jobbank",
-   "city": "Halton Hills",
-   "location": "Halton Hills",
-   "region": "ontario",
-   "km": 59,
-   "mode": "On-site",
-   "term": "unclear",
-   "term_months": [],
-   "start": "unclear",
-   "pay": [
-    20.0,
-    22.0
-   ],
-   "kw": [
-    "SolidWorks",
-    "Design",
-    "Systems",
-    "Manufacturing"
-   ],
-   "skills": [
-    "CAD",
-    "AutoCAD"
-   ],
-   "match": 0.84,
-   "citizen": false,
-   "posted": "2026-10-30",
-   "deadline": null,
-   "snippet": "intern Title posted on Talent.com - Machine Maintenance Coordinator Intern Posted on October 30, 2026 by Employer details BRC Group Inc. Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <h3>Position Summary</h3><p>The Machine Maintenance Coordinator Intern will support the Maintenance and Engineering teams in identifying opportunities to improve production efficiency, optimize machinery performance, and enhance manufacturing processes. This role involves analyzing production data, assisting with preventative maintenance initiatives, supporting",
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-26",
    "missed": 26,
    "active": false,
    "is_new": false,
    "score": 59,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "f35a4534f73e",
@@ -7052,11 +6966,11 @@
    "snippet": "Req ID: 142608 Remote Position: No Region: Europe Country: Spain State/Province: La Pobla De Vallbona City: Valencia General Overview Functional Area: Engineering (ENG) Career Stream: Product Design (DSN) Role: Technical Support 1 (TS1) Job Title: Design Engineering Support 1 Job Code: TS1-ENG-DES Job Level: Level 04 Direct/Indirect Indicator: Indirect Summary Company: Celestica Valencia S.A. Celestica is a Canadian company, world leader in the electronic manufacturing sector. The plant in Valencia focuses its activities in the Aerospace, Industrial and Healthcare areas, producing and assembling high complexity products. The main differentiator in Valencia facilities are its design capabilit",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-16",
-   "missed": 9,
+   "missed": 10,
    "active": false,
    "is_new": false,
    "score": 52,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "9ceda752044a",
@@ -7089,11 +7003,11 @@
    "snippet": "Company Overview: Multimatic Niche Vehicles North America (MNVNA) is the exclusive production facility of the Ford Mustang GTD. Previous assembly programs have been Ford GT, GT Mk II, GT Mk IV supercars and the Ford Bronco DR racing truck. Position Overview: This position is for a 6-month co-op term, starting January 2027. The IT Co-Op Student will play a key role in providing support for all areas of IT. You will be responsible for system updates, troubleshooting problems, and providing hands-on support for IT issues within our organization. The ideal candidate will be detail-oriented, thorough, and organized. Key Responsibilities: Provide technical assistance to end users in an office/plan",
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-18",
-   "missed": 8,
+   "missed": 9,
    "active": false,
    "is_new": false,
    "score": 48,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "3048f4390f52",
@@ -7125,11 +7039,11 @@
    "snippet": "intern Title posted on CareersInFood.com - Operations Engineering Intern Co-op - Winter Posted on October 30, 2026 by Employer details Bunge North America Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details City : Harrowby State : Manitoba (CA-MB) Country : Canada (CA) Requisition Number : 47739 A Day in the Life:The Bunge Engineering Internship Program is looking for collaborative results oriented candidates with strong critical thinking and communication skills. The internship is designed to give you an understanding of the operations and proce",
    "first_seen": "2026-10-31",
    "last_seen": "2026-11-28",
-   "missed": 24,
+   "missed": 25,
    "active": false,
    "is_new": false,
    "score": 48,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "91e39463e7e9",
@@ -7163,11 +7077,11 @@
    "snippet": "As an Intern Bachelors Field Service Engineer here at Honeywell, you will gain hands-on experience and exposure to field service operations. You will have the opportunity to work on real projects, providing technical support and learning from experienced engineers. This role will help you develop your problem-solving skills and technical expertise in a practical setting. In this role, you will impact the success of our field service operations by supporting the team in troubleshooting and resolving technical issues, assisting in project execution, and contributing to customer satisfaction. At Honeywell, our people leaders play a critical role in developing and supporting our employees to hel",
    "first_seen": "2026-11-06",
    "last_seen": "2026-12-07",
-   "missed": 18,
+   "missed": 19,
    "active": false,
    "is_new": false,
    "score": 48,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "93fa59e26401",
@@ -7202,11 +7116,11 @@
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-10",
-   "missed": 15,
+   "missed": 16,
    "active": false,
    "is_new": false,
-   "score": 47,
-   "missed_on": "2026-12-26"
+   "score": 46,
+   "missed_on": "2026-12-27"
   },
   {
    "id": "1698711beb49",
@@ -7246,11 +7160,11 @@
    "snippet": "Engineering Co-op Student – Inspection & Maintenance Systems (Winter 2027) About Us Ready to kickstart your career in one of Canada’s rapidly growing industries? Join Kinectrics, a company that takes pride in being consistently ranked as one of the best places to work in the nuclear and energy sector, where purpose and people mean as much as innovation and growth. Since 2023, Kinectrics has employed over 200 students, providing them with the opportunity to grow and make a meaningful impact. Being recognized as Best Co-op Employer of the Year and recipient of the University of Waterloo Award for Next Generation Employment Innovation reflects our commitment to developing the next generation of",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-29",
-   "missed": 25,
+   "missed": 26,
    "active": false,
    "is_new": false,
    "score": 46,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "bb9c8d8d7a59",
@@ -7282,11 +7196,11 @@
    "snippet": "Key Responsibilities: Work closely with the quality, process engineering, and production departments to support program launches and current production activities. Assist in the physical inspection, testing, labeling and packing of prototype parts. Assist in the physical inspection and testing of production parts. Assist in checking parts on stamping, weld and final check fixtures including preparing data obtained for reports. Assist on assembly lines as needed for both regular production and launch builds. Assist Quality Engineers in GM EPC & Ford FIREWALL (Early Production Containment). Assist Quality Engineers in customer concern sort and containment activities. Complete test data entry a",
    "first_seen": "2026-09-29",
    "last_seen": "2026-12-15",
-   "missed": 11,
+   "missed": 12,
    "active": false,
    "is_new": false,
    "score": 45,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "6924697ac5f6",
@@ -7320,11 +7234,11 @@
    "snippet": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09",
-   "missed": 16,
+   "missed": 17,
    "active": false,
    "is_new": false,
    "score": 45,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "903262940a01",
@@ -7354,11 +7268,11 @@
    "snippet": "Key Responsibilities: Collaborating with stakeholders to identify and document software application requirements. Designing application architecture, considering scalability, performance, and security aspects. Writing clean, efficient code using relevant programming languages and frameworks. Performing unit, integration, and system testing to identify and resolve bugs. Deploying applications to production environments. Providing ongoing maintenance, resolving production issues, and addressing user concerns. Creating clear and concise technical documentation for applications. Monitoring application performance and identifying areas for improvement. Basic Requirements: Currently enrolled in a ",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-15",
-   "missed": 11,
+   "missed": 12,
    "active": false,
    "is_new": false,
    "score": 44,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "b1ce23c174a8",
@@ -7391,11 +7305,11 @@
    "snippet": "Job Location CINCINNATI GENERAL OFFICES Job Description P&G is the largest consumer packaged goods company in the world. We have operations in over 75 countries, with 65 trusted brands that improve lives for 5 billion consumers worldwide. This brings many advantages, including the opportunity for our employees to enjoy a diverse and rewarding lifelong career filled with new and exciting challenges. We give you the tools to become a world class leader! P&G is recognized as one of the Top Companies for Executive Women, Fast Company Best Workplace for Innovators, and as one of the Most Reputable Companies by both Forbes and Fortune. How would you like to spend your summer on a dynamic team supp",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-20",
-   "missed": 6,
+   "missed": 7,
    "active": false,
    "is_new": false,
    "score": 40,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "8a3acbe2ba04",
@@ -7425,11 +7339,11 @@
    "snippet": "Requisition ID: 102664 Job Category: Campus Location: Mississauga, ON, Canada Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Join our Project Delivery Group (PDG), a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies, asset building an",
    "first_seen": "2026-10-23",
    "last_seen": "2026-11-29",
-   "missed": 25,
+   "missed": 26,
    "active": false,
    "is_new": false,
    "score": 35,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "30b67df0049b",
@@ -7459,11 +7373,11 @@
    "snippet": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office Job Description When you’re part of Thermo Fisher Scientific, you’ll do challenging work and be part of a team that values performance, quality, and innovation. As part of a successful, growing global organization, you will be encouraged to perform at your best. We give our people the resources and opportunities to make meaningful contributions to the world. The Team Our Supplier Quality team focuses on ensuring supplier performance, product quality, and supply chain reliability. We work closely with suppliers and internal teams to identify risks, resolve quality issues, and drive continuous improvement. The Position Are you a ",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-10",
-   "missed": 15,
+   "missed": 16,
    "active": false,
    "is_new": false,
-   "score": 35,
-   "missed_on": "2026-12-26"
+   "score": 34,
+   "missed_on": "2026-12-27"
   },
   {
    "id": "439a099269f6",
@@ -7496,11 +7410,11 @@
    "snippet": "intern Title posted on Talent.com - Engineering Intern - Structural EIT Posted on December 07, 2026 by Employer details Cementation Canada Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <p><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong>Location: </strong>North Bay, ON<br /><strong>Hybrid Work Schedule: </strong>Remote Option: Monday & Friday / In-Office: Tuesday, Wednesday, Thursday.<br /><strong>Job Type: </strong>Full Time, Permanent, 40HRs/WK.<br /><strong>Reports To: </strong>Lead Discipl",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-19",
-   "missed": 6,
+   "missed": 7,
    "active": false,
    "is_new": false,
    "score": 33,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "d62f4bedb534",
@@ -7533,11 +7447,11 @@
    "snippet": "intern Title posted on Talent.com - Engineering Intern - Structural EIT Posted on December 07, 2026 by Employer details Cementation Canada Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <p><span style=\"font-family: verdana, geneva, sans-serif; font-size: 12pt; color: #000000;\"><strong>Location: </strong>North Bay, ON<br /><strong>Hybrid Work Schedule: </strong>Remote Option: Monday & Friday / In-Office: Tuesday, Wednesday, Thursday.<br /><strong>Job Type: </strong>Full Time, Permanent, 40HRs/WK.<br /><strong>Reports To: </strong>Lead Discipl",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-13",
-   "missed": 10,
+   "missed": 11,
    "active": false,
    "is_new": false,
    "score": 33,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "14cc570ee18e",
@@ -7571,11 +7485,11 @@
    "snippet": "As an Intern Bachelors Field Service Engineer here at Honeywell, you will gain hands-on experience and exposure to field service operations. You will have the opportunity to work on real projects, providing technical support and learning from experienced engineers. This role will help you develop your problem-solving skills and technical expertise in a practical setting. In this role, you will impact the success of our field service operations by supporting the team in troubleshooting and resolving technical issues, assisting in project execution, and contributing to customer satisfaction. At Honeywell, our people leaders play a critical role in developing and supporting our employees to hel",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-03",
-   "missed": 22,
+   "missed": 23,
    "active": false,
    "is_new": false,
    "score": 32,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "32c089af8ec3",
@@ -7607,11 +7521,11 @@
    "snippet": "Requisition ID: 102186 Job Category: Campus Location: Mississauga, ON, Canada Join a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally. Our Project Delivery Group (PDG) is a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies, asset building and o",
    "first_seen": "2026-10-08",
    "last_seen": "2026-11-29",
-   "missed": 25,
+   "missed": 26,
    "active": false,
    "is_new": false,
    "score": 29,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "e938f0f6b371",
@@ -7648,11 +7562,11 @@
    "snippet": "intern Title posted on Talent.com - Fleet and Facilities Intern (SS.27.11) Posted on December 01, 2026 by Employer details Norfolk County Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <p><strong>Located in the heart of Southwestern Ontario, Norfolk County is where big vision meets unlimited potential.</strong></p><p>As one of Ontario?s largest single-tier municipalities and home to over 70,000 people, Norfolk is bold, diverse, and proudly local - a municipality that thrives on innovation, collaboration, and connection. Here, you?ll find end",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-19",
-   "missed": 6,
+   "missed": 7,
    "active": false,
    "is_new": false,
    "score": 18,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   },
   {
    "id": "4ae7f4dfb80a",
@@ -7689,11 +7603,11 @@
    "snippet": "intern Title posted on Talent.com - Fleet and Facilities Intern (SS.27.11) Posted on December 01, 2026 by Employer details Norfolk County Save to favourites Your favourites To add a job posting to your favourites, you need a Job Bank account. Sign in or sign up now! Sign in Sign up for a Plus account Actions Email Copy link Job details <p><strong>Located in the heart of Southwestern Ontario, Norfolk County is where big vision meets unlimited potential.</strong></p><p>As one of Ontario?s largest single-tier municipalities and home to over 70,000 people, Norfolk is bold, diverse, and proudly local - a municipality that thrives on innovation, collaboration, and connection. Here, you?ll find end",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-11",
-   "missed": 12,
+   "missed": 13,
    "active": false,
    "is_new": false,
    "score": 18,
-   "missed_on": "2026-12-26"
+   "missed_on": "2026-12-27"
   }
  ]
 }
